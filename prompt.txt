@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1 ("Pets complain, one line, one laugh", $2, free, deadline 2 Dec 2026 01:45 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 140 characters.
+
+Entry (129 chars): "You dragged my sunbeam three inches sideways to reach an outlet for your laptop. I am now sleeping on your keyboard out of spite."
+
+Approach: a cat's petty grievance — the human moved its sunbeam three inches to plug in a laptop; retaliation is the classic cat-on-keyboard, done out of spite. Drafted 4 candidates, judged by gpt-6.1-sol as harsh critic: winner B, draft score 58/100 (honest: cat-on-keyboard revenge is predictable; fix applied — clarified how plugging in the laptop displaced the sunbeam).
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate, writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (2 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
